@@ -48,6 +48,8 @@ import youtubeYCoinsHeaderImage from '@/context/mqn1yLJtzR.png'
 import youtubeYCoinsBuyImage from '@/context/adXCxXs2WL.png'
 import youtubeYCoinsShopImage from '@/context/XlVD8Pl3gW.png'
 import sheepLadderDonationsImage from '@/context/HDGqpa8dGw.jpg'
+import mancyHeaderImage from '@/context/bcc06c56-cf47-4bc7-adaf-de9a314ea34b.png'
+import mancyRehabImage from '@/context/fdc55333-1d5f-4835-8ea5-473fd490ccfd.webp'
 
 
 const hero1Image =
@@ -130,6 +132,92 @@ export interface Article {
 }
 
 export const articles: Article[] = [
+  {
+    id: '98437381',
+    slug: 'mancy-beaver-neuralink-wildlife-rehabilitation',
+    title:
+      'Meet Mancy, the Brain-Damaged Beaver Found Alone in the Woods Who Could Become Neuralink’s Most Unexpected Patient',
+    shortTitle: 'Mancy the beaver at the center of an imagined Neuralink rehab project',
+    summary:
+      'In this fictional feature, rescuers in Massachusetts find a disoriented young beaver with severe neurological injuries. Beaver Institute, Inc. and Neuralink then explore whether brain technology could help him remember how to swim—and how to dam.',
+    body: [
+      'A rescued beaver suffering from severe neurological damage has been given a second chance at life through an extraordinary partnership between Beaver Institute, Inc. and Neuralink.',
+      'What began as an ordinary morning walk through the forests of Massachusetts could become one of the most unusual stories in modern neuroscience.',
+      'A young beaver, now named Mancy, was discovered wandering alone several miles from the nearest known beaver colony, severely injured, disoriented and struggling to perform even the most basic survival instincts.',
+      'Today, that same little beaver is at the center of an ambitious experimental rehabilitation project.',
+      'In this imagined development, Beaver Institute, Inc. has officially received approval for a partnership with Elon Musk’s neurotechnology company, Neuralink, to investigate whether advanced neurological technology could help Mancy regain some of his lost abilities.',
+      { type: 'heading', text: 'A beaver that forgot how to be a beaver' },
+      'Mancy was initially discovered by a local hiker who noticed something unusual near a fallen oak tree.',
+      'A small beaver was repeatedly picking up the same stick, carrying it several feet, dropping it and returning to where he had started.',
+      'He continued doing this for nearly 40 minutes.',
+      'There was no river nearby. No dam. No other beavers.',
+      'Just Mancy and his stick.',
+      'When wildlife rescuers arrived, they discovered that the animal was severely dehydrated, underweight and displaying significant neurological abnormalities.',
+      'He appeared unable to maintain his balance, frequently walked in circles and showed little awareness of his surroundings.',
+      'Perhaps most concerning, Mancy appeared to have forgotten how to swim.',
+      {
+        type: 'image',
+        src: mancyRehabImage,
+        alt: 'Mancy the beaver during rehabilitation at a wildlife care facility',
+        caption: 'Mancy during rehabilitation. Alma Shriq News fictional feature image.',
+      },
+      { type: 'heading', text: 'The mystery behind Mancy’s injuries' },
+      'Following his rescue, Mancy was placed under the care of wildlife rehabilitation specialists working alongside Beaver Institute, Inc.',
+      'Neurological examinations revealed extensive brain damage affecting his coordination, spatial awareness and motor functions.',
+      'The exact cause remains unknown.',
+      'Rescuers believe Mancy may have suffered a traumatic head injury during a violent storm that destroyed part of a nearby beaver habitat.',
+      'Search teams later discovered the remains of a collapsed dam approximately three miles from where Mancy was found.',
+      'Whether it was once his home remains a mystery.',
+      { type: 'heading', text: 'The little beaver who refused to give up' },
+      'Despite his condition, Mancy quickly became a favorite among his caretakers.',
+      'He developed an unusual attachment to a small red apple, which he carried around his enclosure and slept beside every night.',
+      'But what happened during his third week of rehabilitation surprised everyone involved.',
+      'After a caretaker accidentally left a small water bowl leaking overnight, Mancy began collecting pieces of bedding, wooden toys and anything else he could find.',
+      'By morning, he had constructed a small, remarkably organized barrier around the leaking bowl.',
+      'For the first time since his rescue, Mancy had attempted to build a dam.',
+      'Somewhere beneath the neurological damage, his natural instincts were still there.',
+      { type: 'heading', text: 'Neuralink enters the story' },
+      'Mancy’s unusual case eventually attracted the attention of researchers interested in neurological rehabilitation and brain-computer interfaces.',
+      'Following several weeks of discussions, Neuralink and Beaver Institute, Inc. approved a collaborative project dedicated to exploring potential rehabilitation options for the injured beaver.',
+      'The initiative, internally nicknamed Project Mancy, would become Neuralink’s first dedicated wildlife rehabilitation partnership in years within this fictional story.',
+      { type: 'heading', text: 'What Project Mancy would study' },
+      'The proposed research would focus on several key areas:',
+      {
+        type: 'list',
+        items: [
+          'Restoring motor coordination and balance',
+          'Understanding damaged neurological pathways',
+          'Improving spatial awareness',
+          'Recovering natural swimming abilities',
+          'Exploring the relationship between memory and instinct',
+        ],
+      },
+      'The initial phase would involve noninvasive neurological monitoring, behavioral observation and specialized rehabilitation.',
+      'Any potential implant procedure would remain subject to independent veterinary and ethical approval.',
+      { type: 'heading', text: 'Could Mancy change the future of animal rehabilitation?' },
+      'While brain-computer interfaces have largely attracted attention for their potential applications in human medicine, Mancy’s story raises an intriguing question.',
+      'Could similar technology one day help injured animals recover abilities they have lost?',
+      'For wildlife suffering from traumatic brain injuries, successful rehabilitation can mean the difference between returning to nature and spending the remainder of their lives in permanent care.',
+      'Mancy could offer researchers a unique opportunity to explore that possibility.',
+      'There are no guarantees, and his journey could take months or even years.',
+      { type: 'heading', text: 'One stick at a time' },
+      'Today, Mancy continues his daily rehabilitation routine, surrounded by wooden branches, fresh vegetables, warm blankets and his favorite red apples.',
+      'He still occasionally walks in circles.',
+      'He still struggles to keep his balance.',
+      'And every morning, he picks up a small wooden stick and carries it across his enclosure.',
+      'His caretakers have decided to keep the original stick he was found carrying in the woods.',
+      'They hope that one day, when Mancy is finally ready to return to the wild, it will become the first piece of his very own dam.',
+      'This article is a fictional feature. Beaver Institute, Inc., Neuralink, Project Mancy, Mancy the beaver and the events described are imagined for storytelling purposes and are not reporting on real people, companies or animals.',
+    ],
+    category: 'Wildlife & Technology',
+    section: 'tech',
+    date: '2026-12-16',
+    time: '12:18',
+    byline: 'Alma Shriq News Fictional Feature Desk',
+    image: mancyHeaderImage,
+    imageAlt: 'Mancy, a young beaver, resting in a rehabilitation enclosure',
+    imageCredit: 'Alma Shriq News fictional feature photograph',
+  },
   {
     id: '98437370',
     slug: 'olga-sulla-jpmorgan-harassment-pay-lawsuit',
