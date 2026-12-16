@@ -1,4 +1,5 @@
-import { StoryRow, Ranking } from '@/components/Stories'
+import type { Metadata } from 'next'
+import { StoryRow, Ranking, storyUrl } from '@/components/Stories'
 import SectionHeading from '@/components/SectionHeading'
 import ShareBar from '@/components/ShareBar'
 import Bookmark from '@/components/Bookmark'
@@ -13,6 +14,24 @@ const FALLBACK_HERO_IMAGE =
 interface ArticlePageProps {
   params: {
     slug: string
+  }
+}
+
+export function generateMetadata({ params }: ArticlePageProps): Metadata {
+  const article = getArticleBySlug(params.slug)
+  if (!article) return { title: 'Article not found', robots: { index: false } }
+
+  const image = getArticleImageSrc(article.image)
+  const preview = {
+    title: article.title,
+    description: article.summary,
+    images: image ? [{ url: image, alt: article.imageAlt ?? article.title }] : undefined,
+  }
+  return {
+    title: `${article.title} | ${SITE_NAME}`,
+    description: article.summary,
+    openGraph: { ...preview, type: 'article', siteName: SITE_NAME, url: storyUrl(article) },
+    twitter: { ...preview, card: 'summary_large_image' },
   }
 }
 
@@ -86,6 +105,19 @@ function Caption({ children }: { children: React.ReactNode }) {
     <figcaption className="st-caption mt-2 border-t border-[color:var(--border-subtle)] pt-2">
       {children}
     </figcaption>
+  )
+}
+
+function PhotoCredit({ article }: { article: Article }) {
+  const credit = article.imageCredit ?? `${article.title} — ${SITE_NAME} file image.`
+  return (
+    <Caption>
+      {article.imageSource ? (
+        <a href={article.imageSource} target="_blank" rel="noopener noreferrer" className="underline">
+          {credit}
+        </a>
+      ) : credit}
+    </Caption>
   )
 }
 
@@ -170,14 +202,10 @@ export default function ArticlePage({ params }: ArticlePageProps) {
               <figure className="mb-7">
                 <img
                   src={articleImageSrc ?? FALLBACK_HERO_IMAGE}
-                  alt="AI agent connected to a live crypto trading dashboard"
+                  alt={article.imageAlt ?? article.title}
                   className="st-media h-auto w-full object-cover"
                 />
-                <Caption>
-                  Illustrative: Gemini&apos;s new &ldquo;Agentic Trading&rdquo; panel lets a
-                  &ldquo;My Trading Agent&rdquo; and a dedicated &ldquo;Meme Agent&rdquo; trade
-                  under granular, user-defined permissions.
-                </Caption>
+                <PhotoCredit article={article} />
               </figure>
 
               <div className="article-content">
@@ -443,9 +471,7 @@ export default function ArticlePage({ params }: ArticlePageProps) {
                     alt={article.imageAlt ?? article.title}
                     className="st-media mx-auto h-auto max-h-[520px] w-full object-cover"
                   />
-                  <Caption>
-                    {article.imageCredit ?? `${article.title} — ${SITE_NAME} file image.`}
-                  </Caption>
+                  <PhotoCredit article={article} />
                 </figure>
               ) : null}
 
@@ -510,6 +536,14 @@ export default function ArticlePage({ params }: ArticlePageProps) {
                       <a href={article.source.url} target="_blank" rel="noopener noreferrer">
                         {article.source.credit}
                       </a>
+                      {article.primarySource && (
+                        <div>
+                          <strong>Official source:</strong>{' '}
+                          <a href={article.primarySource.url} target="_blank" rel="noopener noreferrer">
+                            {article.primarySource.credit}
+                          </a>
+                        </div>
+                      )}
                     </>
                   ) : (
                     <>

@@ -17,4 +17,4 @@ export const company = [
   { href: '/terms', label: 'Terms of service' },
 ]
 
-export const topics = ['OpenAI', 'New York', 'Bitcoin', 'World Cup', 'Taiwan', 'Knicks']
+export const topics = ['Ukraine', 'OpenAI', 'USPS', 'New York', 'Islanders', 'H&R Block']

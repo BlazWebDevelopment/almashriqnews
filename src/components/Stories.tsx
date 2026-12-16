@@ -10,11 +10,11 @@ export function storyUrl(article: Article) {
   return `/article/${getArticleSlug(article)}`
 }
 
-function Photo({ article, eager }: { article: Article; eager?: boolean }) {
-  const src = getArticleImageSrc(article.image)
+function Photo({ article, lead }: { article: Article; lead?: boolean }) {
+  const src = getArticleImageSrc(lead ? article.leadImage ?? article.image : article.image)
   return src ? (
     <div className="photo">
-      <img src={src} alt="" loading={eager ? 'eager' : 'lazy'} />
+      <img src={src} alt="" loading={lead ? 'eager' : 'lazy'} />
     </div>
   ) : null
 }
@@ -40,7 +40,7 @@ export function Lead({ article }: { article: Article }) {
   return (
     <article className="lead">
       <Link href={storyUrl(article)}>
-        <Photo article={article} eager />
+        <Photo article={article} lead />
         <div className="lead-copy">
           <span className="section-label">{article.category}</span>
           <h1 className="headline">{article.shortTitle ?? article.title}</h1>

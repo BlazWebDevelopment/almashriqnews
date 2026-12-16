@@ -13,16 +13,16 @@ import SectionHeading from '@/components/SectionHeading'
 import { Lead, Ranking, StoryCard, StoryRow, storyUrl } from '@/components/Stories'
 
 // The lead and picks are pinned independently of the chronological wire.
-const lead = getArticleById('98437313') ?? articles[0]
+const lead = getArticleById('98437374') ?? articles[0]
 const picks = [
-  '98437349',
-  '98437341',
-  '98437304',
-  '98437314',
-  '98437352',
-  '98437339',
-  '98437305',
-  '98437324',
+  '98437371',
+  '98437373',
+  '98437375',
+  '98437372',
+  '98437376',
+  '98437377',
+  '98437378',
+  '98437379',
 ]
   .map(getArticleById)
   .filter((item): item is Article => !!item)
