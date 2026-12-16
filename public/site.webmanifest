@@ -1,11 +1,10 @@
 {
   "name": "Alma Shriq News",
   "short_name": "ASN",
-  "description": "Alma Shriq News (ASN) is an independent newsroom covering world politics, business, technology, sport and culture.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#c8102e",
+  "theme_color": "#154ee8",
   "icons": [
     {
       "src": "/icon-192.png",

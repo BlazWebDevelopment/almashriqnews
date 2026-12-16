@@ -24,9 +24,8 @@ const faqs: { q: string; a: React.ReactNode }[] = [
     q: 'How do I subscribe to the newsletter?',
     a: (
       <p>
-        Scroll to the &ldquo;Daily briefing&rdquo; card on the home page, or to the form in the
-        footer of any page. Enter your email and click <strong>Subscribe</strong>. You&apos;ll see
-        a green &ldquo;Successfully subscribed!&rdquo; confirmation when it&apos;s done.
+        The <a href="#newsletter">Morning Briefing</a> form saves your email preference on this
+        device. Email delivery is not connected yet.
       </p>
     ),
   },
@@ -34,9 +33,8 @@ const faqs: { q: string; a: React.ReactNode }[] = [
     q: 'How do I unsubscribe?',
     a: (
       <p>
-        Every email includes a one-click unsubscribe link. You can also unsubscribe directly on
-        the site: open the newsletter card, then click <strong>Use a different email</strong>{' '}
-        under the success message to clear your subscription on this device.
+        Click <strong>Use a different email</strong> in the Morning Briefing section to remove
+        the saved address from this browser.
       </p>
     ),
   },
@@ -45,8 +43,7 @@ const faqs: { q: string; a: React.ReactNode }[] = [
     a: (
       <p>
         Click <strong>Use a different email</strong> on the newsletter card to clear your current
-        subscription, then submit the new email address. We&apos;ll start sending the briefing to
-        the new address from the next morning.
+        preference, then submit the new email address.
       </p>
     ),
   },
@@ -56,8 +53,7 @@ const faqs: { q: string; a: React.ReactNode }[] = [
       <p>
         Alma Shriq News stores your subscription preference in your browser&apos;s local storage. If
         you use private/incognito mode, clear cookies regularly, or switch devices, you may see
-        the subscription form again — but you remain subscribed on our end. Just submit the same
-        email; it won&apos;t create duplicates.
+        the subscription form again.
       </p>
     ),
   },
@@ -65,9 +61,18 @@ const faqs: { q: string; a: React.ReactNode }[] = [
     q: 'How do I search for a story?',
     a: (
       <p>
-        Use the search bar at the top of any page (or the mobile search field below it). Hit
+        Select the magnifying glass at the top of any page and type a keyword. Hit
         Enter to see results across every section. You can also try one of the popular tags on
         the <Link href="/search?q=Bitcoin">search page</Link>.
+      </p>
+    ),
+  },
+  {
+    q: 'Where can I find my saved stories?',
+    a: (
+      <p>
+        Choose <Link href="/saved">Saved stories</Link> in the menu. Bookmarks are stored in
+        this browser only. Select the filled bookmark on a story to remove it.
       </p>
     ),
   },

@@ -1,8 +1,7 @@
 # Alma Shriq News (ASN)
 
-A daily tabloid front page built with Next.js — world, business, technology,
-sport and culture, set flat and loud in the 2015 tradition: red masthead slab,
-hard rules, clean type on white.
+Responsive Next.js news publication covering politics, business, technology,
+sports and culture.
 
 ## Development
 
@@ -13,31 +12,22 @@ npm run dev
 
 ## Design system
 
-Tokens live in `src/app/globals.css` as CSS custom properties, with a matching
-Tailwind palette under the `asn` namespace in `tailwind.config.ts`.
+`src/app/globals.css` defines the ink, paper and cobalt palette and responsive
+layouts. Source Serif 4 is used for display headlines and article text; Libre
+Franklin for compact headlines, navigation and forms. Both are self-hosted.
 
-- **Ink** `#111111` on paper `#ffffff`, with flat grey `#f4f4f4` surfaces
-- **House red** `#c8102e` carries the masthead slab, the medallion, links,
-  kickers, section tabs and live furniture; `#9c0a22` is its deep shade
-- **Ink slabs** carry the utility rail and the footer
-- Square corners, hard hairline rules, no gradients and no soft shadows
+The homepage lead and Editor’s Picks are curated by article ID in `src/app/page.tsx`.
+The Latest News feed uses the dates and times in `src/data/articles.ts`. Optional
+`shortTitle` values are for compact placements and do not change story URLs.
 
-The mark is a red medallion — a white rising sun over a horizon rule inside a
-thin white ring. "Al Mashriq" is the East, the place of sunrise, so the symbol
-is the name.
-
-Typography is self-hosted from `src/fonts` and wired up in `src/app/layout.tsx`:
-
-| Role | Face | CSS variable |
-| --- | --- | --- |
-| Masthead, headlines, decks, navigation, meta, forms | Libre Franklin | `--font-ui` |
-| Article body and long-form prose | Source Serif 4 | `--font-editorial` |
+Bookmarks and newsletter preferences use browser local storage. No email
+delivery service is configured.
 
 ## Brand assets
 
-The ASN monogram, favicon, app icons, social card, wordmark and web manifest are
-all generated from real Libre Franklin outlines, so they render identically
-without the webfont loaded:
+Regenerate the globe symbol, SVG wordmark, four-size ICO, mobile icons,
+social card and web manifest together. The generator caches the Source Serif 4
+outlines in `scripts/.cache` on first run.
 
 ```bash
 npm run brand

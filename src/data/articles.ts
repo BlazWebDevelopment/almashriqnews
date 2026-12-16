@@ -56,18 +56,14 @@ const hero2Image =
   'https://images.unsplash.com/photo-1593696954577-ab3d39317b97?w=1600&q=80&auto=format&fit=crop'
 const ronDesantis2028Image =
   'https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1600&q=80&auto=format&fit=crop'
-const blueIvyMetGalaImage =
-  'https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1600&q=80&auto=format&fit=crop'
+const blueIvyMetGalaImage = '/images/blueIvyMetGala.webp'
 const blueIvyMetGalaInlineImage =
   'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1600&q=80&auto=format&fit=crop'
-const swabotImage =
-  'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1600&q=80&auto=format&fit=crop'
+const swabotImage = '/images/swabot.webp'
 const swabotInlineImage =
   'https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?w=1600&q=80&auto=format&fit=crop'
-const americanMusicAwardsImage =
-  'https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=1600&q=80&auto=format&fit=crop'
-const xboxCopilotImage =
-  'https://images.unsplash.com/photo-1592155931584-901ac15763e3?w=1600&q=80&auto=format&fit=crop'
+const americanMusicAwardsImage = '/images/americanMusicAwards.webp'
+const xboxCopilotImage = '/images/xboxCopilot.webp'
 const craigWayneBoydImage =
   'https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1600&q=80&auto=format&fit=crop'
 const mcdonaldsSodaImage =
@@ -87,44 +83,33 @@ const openAiImage =
   'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1600&q=80&auto=format&fit=crop'
 
 /* Stock file images used illustratively where no licensed news photo is held. */
-const montecitoEstateImage =
-  'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=80&auto=format&fit=crop'
+const montecitoEstateImage = '/images/montecitoEstate.webp'
 const montecitoGroundsImage =
   'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1600&q=80&auto=format&fit=crop'
-const cyclingTeamImage =
-  'https://images.unsplash.com/photo-1541625602330-2277a4c46182?w=1600&q=80&auto=format&fit=crop'
+const cyclingTeamImage = '/images/cyclingTeam.webp'
 const cyclingPelotonImage =
   'https://images.unsplash.com/photo-1517649763962-0c623066013b?w=1600&q=80&auto=format&fit=crop'
-const iranPortSanctionsImage =
-  'https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=1600&q=80&auto=format&fit=crop'
+const iranPortSanctionsImage = '/images/iranPortSanctions.webp'
 const iranTankerTrafficImage =
   'https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=1600&q=80&auto=format&fit=crop'
-const fairfaxPoliceImage =
-  'https://images.unsplash.com/photo-1453873531674-2151bcd01707?w=1600&q=80&auto=format&fit=crop'
-const pncParkImage =
-  'https://images.unsplash.com/photo-1471295253337-3ceaaedca402?w=1600&q=80&auto=format&fit=crop'
+const fairfaxPoliceImage = '/images/fairfaxPolice.webp'
+const pncParkImage = '/images/pncPark.webp'
 const washingtonDcImage =
   'https://images.unsplash.com/photo-1617581629397-a72507c3de9e?w=1600&q=80&auto=format&fit=crop'
 const dsaRallyImage =
   'https://images.unsplash.com/photo-1567942712661-82b9b407abbf?w=1600&q=80&auto=format&fit=crop'
-const gansevoortSoccerImage =
-  'https://images.unsplash.com/photo-1552667466-07770ae110d0?w=1600&q=80&auto=format&fit=crop'
+const gansevoortSoccerImage = '/images/gansevoortSoccer.webp'
 const floodlitPitchImage =
   'https://images.unsplash.com/photo-1487466365202-1afdb86c764e?w=1600&q=80&auto=format&fit=crop'
-const giantsPreseasonImage =
-  'https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=1600&q=80&auto=format&fit=crop'
-const courthouseGavelImage =
-  'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1600&q=80&auto=format&fit=crop'
-const scrambledEggsImage =
-  'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=1600&q=80&auto=format&fit=crop'
+const giantsPreseasonImage = '/images/giantsPreseason.webp'
+const courthouseGavelImage = '/images/courthouseGavel.webp'
+const scrambledEggsImage = '/images/scrambledEggs.webp'
 const restaurantInteriorImage =
   'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600&q=80&auto=format&fit=crop'
-const groceryAisleImage =
-  'https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600&q=80&auto=format&fit=crop'
+const groceryAisleImage = '/images/groceryAisle.webp'
 const bodegaShelvesImage =
   'https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=1600&q=80&auto=format&fit=crop'
-const basketballArenaImage =
-  'https://images.unsplash.com/photo-1504450758481-7338eba7524a?w=1600&q=80&auto=format&fit=crop'
+const basketballArenaImage = '/images/basketballArena.webp'
 
 export type ArticleImage = string | StaticImageData
 
@@ -138,12 +123,16 @@ export type ArticleBodyBlock =
 export interface Article {
   id: string
   title: string
+  shortTitle?: string
   summary: string
   body: ArticleBodyBlock[]
   category: string
   time: string
   section: 'hot' | 'live' | 'newspaper' | 'opinion' | 'tech' | 'finance' | 'culture' | 'sports'
   image?: ArticleImage
+  imageAlt?: string
+  imageCredit?: string
+  source?: { url: string; credit: string }
   byline?: string
   date?: string
   /** Optional manual slug override. When omitted, a slug is derived from the title. */
@@ -152,7 +141,240 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: '98437370',
+    slug: 'olga-sulla-jpmorgan-harassment-pay-lawsuit',
+    title: 'Former JPMorgan adviser alleges harassment and unequal pay in Brooklyn lawsuit',
+    shortTitle: 'Ex-JPMorgan adviser sues over alleged harassment and pay gap',
+    summary:
+      'Olga Sulla says a colleague asked her to be his “office wife” in front of co-workers. Her federal complaint also challenges the bank’s explanation for firing her in December 2025.',
+    body: [
+      'Olga Sulla says JPMorgan Chase recognized her as the top producer among its New York City branches in October 2025. Less than two months later, the bank fired her. In a lawsuit filed in federal court in Brooklyn, the former financial adviser alleges that managers retaliated against her for reporting discrimination.',
+      'The complaint names JPMorgan Chase and four former supervisors. Sulla is seeking to return to her job, recover her client accounts and collect wages and commissions she says the bank owes her. She is also asking for damages.',
+      { type: 'heading', text: 'Complaints across three branches' },
+      'Sulla traces some of the conduct to the Columbus Circle branch in Manhattan, where she worked from late 2022 until the spring of 2023. She alleges that fellow adviser Bradley Hargrave got down on one knee in front of other employees and asked her to be his “office wife.” Hargrave is not a defendant in the case.',
+      'Male advisers regularly expected her to collect their lunches and coffee, Sulla says. According to the complaint, managers laughed when she raised concerns about the way women were treated at the branch.',
+      'Sulla moved to Washington, DC, in May 2023 and then to Brooklyn’s Dumbo neighborhood in April 2024. She alleges that a supervisor in Washington reacted angrily when she declined invitations to lunch alone with him. In Brooklyn, she says, a manager pushed her to give younger male advisers some of her female clients’ accounts.',
+      { type: 'heading', text: 'A dispute over compensation and a concert invitation' },
+      'Sulla puts her fixed annual compensation at $120,000, which she says was $30,000 below what several male colleagues earned. She claims that after her dismissal, male advisers split a portfolio of client accounts worth more than $130 million.',
+      'The bank investigated Sulla’s use of her work email to invite people, including clients, to a concert featuring her daughter. Sulla argues that the inquiry gave the bank a pretext to dismiss her on Dec. 3, 2025. She was 52 at the time.',
+      'The allegations have not been adjudicated. A JPMorgan Chase spokesperson told the New York Post that the bank would defend itself in court and declined to discuss the pending litigation.',
+    ],
+    category: 'Business',
+    section: 'finance',
+    date: '2026-12-16',
+    time: '11:25',
+    byline: 'Alma Shriq News Business Desk',
+    image: '/images/np-jpmorgan-sulla.jpg',
+    imageAlt: 'Financial adviser Bradley Hargrave seated in an office',
+    imageCredit: 'Bradley Hargrave / LinkedIn, via the New York Post',
+    source: {
+      url: 'https://nypost.com/2026/12/16/business/olga-sulla-sues-jpmorgan-after-colleague-allegedly-proposed-she-be-his-office-wife/',
+      credit: 'Ariel Zilber, New York Post',
+    },
+  },
+  {
+    id: '98437369',
+    slug: 'mckenna-kindred-washington-teacher-student-messages',
+    title: 'Messages show Washington teacher asked student to delete chats before abuse investigation',
+    shortTitle: 'Messages reveal teacher’s effort to hide abuse of a student',
+    summary:
+      'Newly reported exchanges shed light on how classmates raised the alarm in the case of McKenna Kindred, who pleaded guilty to first-degree sexual misconduct in 2024.',
+    body: [
+      'Friends of a 17-year-old Washington high school student saw messages he had exchanged with a teacher and confronted her directly. They then told other teachers, who alerted police, according to reporting by News.com.au published in the New York Post.',
+      'The teacher, McKenna Kindred, had been communicating with the student for months before she abused him at her home in November 2022. Kindred was 24 at the time.',
+      { type: 'heading', text: 'What the messages show' },
+      'In a series of early-morning messages after the abuse, Kindred told the teenager that she planned to block his account and asked him to erase their conversation. She sent several messages before he replied, according to the account of the exchanges.',
+      'The student’s mother later told investigators she recalled a payment to her son through Venmo that he described as money for gas. At the time, she did not know which teacher had sent it or why.',
+      { type: 'heading', text: 'The case ended in a guilty plea' },
+      'Kindred lost her teaching job after police arrested her. In March 2024, she pleaded guilty to first-degree sexual misconduct. Her sentence included two years of probation and fines, with no jail time. She was also required to register as a sex offender.',
+      'The newly reported messages concern the events that led to that conviction. The student’s identity is being withheld.',
+    ],
+    category: 'US News',
+    section: 'hot',
+    date: '2026-12-16',
+    time: '10:59',
+    byline: 'Alma Shriq News US Desk',
+    image: '/images/np-kindred-case.jpg',
+    imageAlt: 'McKenna Kindred in court and in an outdoor photograph with her husband',
+    imageCredit: 'New York Post composite, including a courtroom image from KHQ',
+    source: {
+      url: 'https://nypost.com/2026/12/16/us-news/disgraced-teacher-mckenna-kindreds-frantic-texts-to-student-revealed-in-attempt-to-hide-sexual-abuse/',
+      credit: 'Lauren Robinson, News.com.au, via the New York Post',
+    },
+  },
+  {
+    id: '98437368',
+    slug: 'california-police-recover-200-million-nvidia-chips',
+    title: 'California police recover two truckloads of Nvidia chips valued at more than $200 million',
+    shortTitle: 'California police recover over $200 million in stolen Nvidia chips',
+    summary:
+      'Two men face grand theft charges after officers recovered tractor-trailers in Southern California. Investigators say they also prevented the theft of a third shipment.',
+    body: [
+      'A police pursuit in Ontario, California, on Dec. 9 ended with the recovery of one of two stolen tractor-trailers carrying Nvidia chips. Officers found the second truck in Palmdale. Police put the combined value of the shipments at more than $200 million.',
+      'Ontario officers arrested Amrinder Singh, 25, after the driver of the first truck pulled over, according to police. Investigators said they later identified vehicles they believed had accompanied the trucks and arrested Partap Rana Bhanu, 36.',
+      'Both men were being held at the West Valley Detention Center on grand theft charges, the New York Post reported. The charges are allegations, and neither arrest establishes guilt.',
+      { type: 'heading', text: 'A third shipment remained in place' },
+      'Fontana Police Sgt. Nathan Weiske told ABC7 that investigators suspected a coordinated operation. By the time officers had accounted for both missing loads, they had also stopped another shipment from being taken, he said.',
+      'The Inland Empire Cargo Theft Task Force, a regional unit formed in response to repeated freight thefts, is handling the investigation. Fontana police said the estimated value of the two loads far exceeded that of other cargo thefts they had encountered.',
+      'The Post reported that the FBI had joined the investigation. The initial police account did not identify an intended buyer for the chips.',
+    ],
+    category: 'US News',
+    section: 'hot',
+    date: '2026-12-16',
+    time: '10:48',
+    byline: 'Alma Shriq News US Desk',
+    image: '/images/np-nvidia-cargo.jpg',
+    imageAlt: 'Photos of Amrinder Singh and Partap Rana Bhanu alongside pallets of recovered cargo',
+    imageCredit: 'Fontana Police Department / New York Post composite',
+    source: {
+      url: 'https://nypost.com/2026/12/16/us-news/california-cops-bust-two-illegal-nationals-in-200m-nvidia-chip-heist/',
+      credit: 'Ross O’Keefe, New York Post',
+    },
+  },
+  {
+    id: '98437367',
+    slug: 'bucky-irving-walking-boot-buccaneers-retirement',
+    title: 'Bucky Irving shares walking boot photo as questions linger over his NFL future',
+    shortTitle: 'Bucky Irving posts walking boot photo after apparent NFL farewell',
+    summary:
+      'The Tampa Bay running back posted about pain and an apparent farewell to football within hours of each other. His status for the Saints game remains unclear.',
+    body: [
+      'Bucky Irving left Tampa Bay fans with two very different images on Wednesday. In one, the Buccaneers running back is in the stands surrounded by fans. In the other, he is wearing a walking boot.',
+      'The first accompanied a message thanking teammates and reflecting on a football career that Irving, 24, appeared to suggest was over. The later photo came with a description of the pain he was experiencing and words encouraging himself to keep going.',
+      'Reports of an ankle problem emerged between the posts, according to the New York Post. The photo alone does not establish the severity of an injury, and the messages left open whether Irving had made a final decision about retirement.',
+      { type: 'heading', text: 'Tampa Bay prepares for New Orleans' },
+      'Irving had rushed for 1,170 yards and 10 touchdowns through 13 games this season. There was no immediate report of an injury after Tampa Bay beat Baltimore 33–32 on Sunday.',
+      'On Monday evening, Irving joined teammates at an Orlando Magic game. The Post reported that the photograph of him wearing the boot may have been taken that night.',
+      'ESPN reported that Irving was not expected at the team facility Wednesday as preparations began for the New Orleans Saints. Head coach Todd Bowles was due to speak to reporters later in the day.',
+    ],
+    category: 'Sports',
+    section: 'sports',
+    date: '2026-12-16',
+    time: '10:06',
+    byline: 'Alma Shriq News Sports Desk',
+    image: '/images/np-bucky-irving.jpg',
+    imageAlt: 'Bucky Irving carrying the ball against Baltimore and showing a walking boot in a mirror',
+    imageCredit: 'IMAGN Images via Reuters Connect and @bucky / Instagram, via the New York Post',
+    source: {
+      url: 'https://nypost.com/2026/12/16/sports/bucky-irving-adds-injury-twist-to-retirement-drama-with-eye-opening-photo-post/',
+      credit: 'Justin Terranova, New York Post',
+    },
+  },
+  {
+    id: '98437366',
+    slug: 'canada-emergency-cash-paper-maps-cyber-disruptions',
+    title: 'Canada advises households to keep cash and paper maps in case digital services fail',
+    shortTitle: 'Canada recommends cash and paper maps in case of outages',
+    summary:
+      'A new Canadian threat assessment warns that artificial intelligence is accelerating cyberattacks. Officials want families to have a plan for reaching one another without phones or internet access.',
+    body: [
+      'If mobile service went down, would everyone in your household know where to meet? Could you reach a relative without looking up their number? Canada’s latest emergency guidance asks residents to make those decisions while they still have a connection.',
+      'The advice accompanies a report released Tuesday by the Communications Security Establishment, Canada’s signals intelligence agency. It identifies China and Russia among the countries expanding their cyber capabilities and warns of risks to Canadian infrastructure and the economy over the next two years.',
+      'Rajiv Gupta, who leads the Canadian Centre for Cyber Security, highlighted the speed at which automated systems can now operate. The agency says governments are using artificial intelligence to carry out more attacks in less time.',
+      { type: 'heading', text: 'A plan that works offline' },
+      'The household recommendations address everyday tasks that depend on electricity, payment networks and mobile data. Officials encourage residents to:',
+      {
+        type: 'list',
+        items: [
+          'Keep some cash available for essentials if cards or electronic payments stop working.',
+          'Write down key phone numbers and choose someone outside the area who can relay messages.',
+          'Agree on a place to meet if household members cannot reach one another.',
+          'Keep printed maps and essential records, including medical information, somewhere accessible.',
+        ],
+      },
+      'The assessment describes risks over a two-year period. It does not predict a date for a nationwide blackout or say that every service will fail at once.',
+    ],
+    category: 'World',
+    section: 'tech',
+    date: '2026-12-16',
+    time: '10:01',
+    byline: 'Alma Shriq News World Desk',
+    image: '/images/np-canada-preparedness.jpg',
+    imageAlt: 'A customer at a Canadian cash machine, with Defence Minister David McGuinty inset',
+    imageCredit: 'LightRocket via Getty Images and Reuters, via the New York Post',
+    source: {
+      url: 'https://nypost.com/2026/12/16/world-news/canada-urges-citizens-to-stockpile-cash-print-out-maps-to-prep-for-ai-doomsday-reached-such-a-moment/',
+      credit: 'Patrick Reilly, New York Post',
+    },
+  },
+  {
+    id: '98437365',
+    slug: 'christmas-week-storm-us-travel-forecast',
+    title: 'Christmas week travel forecast hinges on whether several storms merge over the US',
+    shortTitle: 'Christmas week could bring heavy rain, high winds and snow',
+    summary:
+      'Forecasters see a growing chance of unsettled holiday weather. The biggest uncertainty is whether a single storm will bring blizzard conditions to parts of the Plains and Midwest.',
+    body: [
+      'Travelers crossing the Cascade Range could be among the first to encounter a shift in the weather ahead of Christmas. A Pacific disturbance is expected to bring mountain snow and lower-elevation rain to the Northwest beginning Friday, Dec. 18, according to the FOX Forecast Center’s Wednesday outlook.',
+      'As colder air spreads across the West, snow could reach lower elevations in western Washington on Sunday or Monday. Forecasters said it was too early to tell whether snow would accumulate in Seattle.',
+      { type: 'heading', text: 'Two possible tracks for Christmas week' },
+      'The critical period for the central US runs from Tuesday, Dec. 22, through Christmas Eve. A southward bend in the polar jet stream is expected to bring cold air into the region. Forecast models disagree on how several disturbances will interact as they move east.',
+      'If the disturbances remain separate, the Plains and Midwest would likely see smaller snow totals and less wind. Drivers farther east could still encounter repeated bouts of heavy rain.',
+      'If they combine into one strong low-pressure system, heavier snow and high winds could produce blizzard conditions in parts of the Plains, Midwest and Great Lakes. Areas farther south could face severe thunderstorms and damaging gusts.',
+      { type: 'heading', text: 'Rain looks more likely in the East' },
+      'On Christmas Eve and possibly Christmas Day, rain could stretch from the Gulf Coast through the Tennessee Valley and Appalachians to the Mid-Atlantic. Some of that rain could reach the Northeast, with the heaviest downpours possible in the Southeast.',
+      'Much of the East is expected to stay relatively warm through at least part of the holiday. Snow is more likely north and west of the storm center. Behind it, temperatures could drop below seasonal averages across the Rockies, Southwest and Plains.',
+      'For anyone deciding when to travel, the Dec. 16 outlook leaves two questions open: how quickly the system will move and where the boundary between rain and snow will fall. Check the local forecast for both ends of the trip closer to departure.',
+    ],
+    category: 'Weather',
+    section: 'hot',
+    date: '2026-12-16',
+    time: '04:59',
+    byline: 'Alma Shriq News Weather Desk',
+    image: '/images/np-christmas-storm.jpg',
+    imageAlt: 'A train in snowy conditions near Detroit with an inset Christmas week forecast map',
+    imageCredit: 'USA TODAY Network via Reuters Connect and FOX Weather, via the New York Post',
+    source: {
+      url: 'https://nypost.com/2026/12/16/us-news/potentially-powerful-christmas-week-storm-threatens-millions-with-damaging-winds-heavy-rain-and-snow/',
+      credit: 'Alexandra Myers, FOX Weather, via the New York Post',
+    },
+  },
+  {
+    id: '98437364',
+    slug: 'college-admissions-deferred-waitlisted-next-steps',
+    title: 'Deferred or waitlisted by a college? How to protect your other options',
+    shortTitle: 'What to do after a college deferral or waitlist offer',
+    summary:
+      'A deferral, a waitlist offer and a rejection call for different responses. Start with the decision letter, then build a calendar around the deadlines you can still meet.',
+    body: [
+      'A student who gets a deferral in mid-December may have just two weeks to finish an application due on New Year’s Day. Spending the first week rewriting an essay for a college that has already read it can leave too little time for the schools still waiting to hear from you.',
+      'Before opening another draft, read the decision in your applicant portal. Look for a response deadline, instructions about midyear grades and any restrictions on submitting new material.',
+      { type: 'heading', text: 'What kind of decision did you get?' },
+      {
+        type: 'list',
+        items: [
+          'Deferred: The college will reconsider your application in a later round. Check whether it needs a form or a new grade report, then keep working on other applications.',
+          'Waitlisted: The college may offer you a place if space opens up. If you still want to attend, follow the instructions to stay on the list. Protect an offer you already have by meeting its enrollment and deposit deadlines.',
+          'Denied: Unless the college describes an appeal process that applies to you, put your time into schools where you can still apply.',
+        ],
+      },
+      { type: 'heading', text: 'Work backward from the next deadline' },
+      'List each college you would be willing and able to attend. Beside its name, write the application deadline, scholarship dates, number of essays and any missing recommendations. Check the dates on the college’s own website, since different programs at the same school can have different deadlines.',
+      'For the 2026–27 application cycle, the New York Post reported regular decision deadlines of Jan. 1 at Harvard, Jan. 2 at Yale and Jan. 5 at Brown. With dates that close together, a student who waits until the first application is finished to start the next one has little room for delays.',
+      'Christopher Rim, founder of admissions consultancy Command Education, told the Post that students should weigh three things when deciding which essays to tackle first: the deadline, the number of essays and how much they want to attend that college.',
+      { type: 'heading', text: 'What belongs in an update?' },
+      'If the college welcomes a letter of continued interest, give the reader something they could not have learned from your original application. A new responsibility, a completed project or a meaningful improvement in your grades can give the admissions office a reason to take another look.',
+      'For example, if you started a tutoring group, explain what changed since you applied. Did you train classmates to lead sessions or change the schedule so more students could attend? A short account of what you did is more useful than a second copy of your activities list.',
+      'Check where to send the update. Brown directs deferred applicants to its portal, while MIT uses a February update form. Ask your school counselor to confirm that any required midyear report goes out on time.',
+      'For the applications still on your desk, read each supplemental essay with the college’s name covered. If it could describe any campus, replace a generic compliment with a specific course, program or opportunity and explain how it connects to something you want to do.',
+    ],
+    category: 'Lifestyle',
+    section: 'culture',
+    date: '2026-12-15',
+    time: '05:00',
+    byline: 'Alma Shriq News Education Desk',
+    image: '/images/np-college-decisions.jpg',
+    imageAlt: 'A student sitting beside a backpack outside a school building',
+    imageCredit: 'Valerii Honcharuk / Adobe Stock, via the New York Post',
+    source: {
+      url: 'https://nypost.com/lifestyle/what-to-do-if-you-get-deferred-or-waitlisted/',
+      credit: 'Will Kenton, New York Post',
+    },
+  },
+
+  {
     id: '98437360',
+    shortTitle: '49ers owner Jed York pleads no contest after Ohio sting',
     title:
       '49ers Owner Jed York Pleads No Contest After $140 Prostitution Sting at Ohio Trailer Park',
     summary:
@@ -185,6 +407,7 @@ export const articles: Article[] = [
 
   {
     id: '98437361',
+    shortTitle: 'Immigrant grocers sue Mamdani over city-owned supermarkets',
     title:
       'Immigrant Grocers Sue Mamdani Over City-Owned Supermarkets, Comparing Plan to a Walmart Invasion',
     summary:
@@ -229,6 +452,7 @@ export const articles: Article[] = [
 
   {
     id: '98437362',
+    shortTitle: 'Enes Kanter Freedom speaks out on courtside clash with Natasha Cloud',
     title:
       'Enes Kanter Freedom Gives His Version of Courtside Clash With Natasha Cloud That Got Him Ejected',
     summary:
@@ -266,6 +490,7 @@ export const articles: Article[] = [
 
   {
     id: '98437363',
+    shortTitle: 'Tourist finds a shocking kitchen note on her Italian restaurant bill',
     title:
       'Tourist Finds “Burn the Eggs and Spit in Them” Printed on Her Bill at Italian Restaurant',
     summary:
@@ -477,6 +702,7 @@ export const articles: Article[] = [
 
   {
     id: '98437349',
+    shortTitle: 'Trump declares an “economic D-Day” against Iran',
     title:
       'Trump Declares an “Economic D-Day” Against Iran and Warns Any Country That Offers Tehran a Lifeline',
     summary:
@@ -585,6 +811,7 @@ export const articles: Article[] = [
 
   {
     id: '98437352',
+    shortTitle: 'Harry and Meghan say Montecito isn’t for sale. The costs tell a different story',
     title:
       'Harry and Meghan Say Montecito Isn’t for Sale. The Carrying Costs Tell a Different Story',
     summary:
@@ -826,6 +1053,7 @@ export const articles: Article[] = [
 
   {
     id: '98437341',
+    shortTitle: 'Roger Federer loses billionaire status after sneaker stock plunges',
     title: 'Roger Federer loses billionaire status as fortune wiped out in day of carnage',
     summary:
       'The 20-time grand slam champion dropped out of the billionaire ranks after luxury sneaker brand On Holding suffered a 19% share price collapse, wiping at least $52 million off the value of Federer\'s 2.5% stake.',
@@ -3317,6 +3545,12 @@ export const articles: Article[] = [
 export function getArticlesBySection(section: string): Article[] {
   return articles.filter(article => article.section === section)
 }
+
+/** Sort dated stories by the printed timestamp; keep undated archive entries in desk order. */
+export const latestArticles = [...articles].sort((a, b) => {
+  if (!a.date || !b.date) return Number(!!b.date) - Number(!!a.date)
+  return b.date.localeCompare(a.date) || b.time.localeCompare(a.time)
+})
 
 /** Turn a title into a URL-safe slug, e.g. "Knicks pull off…" -> "knicks-pull-off". */
 export function slugify(text: string): string {

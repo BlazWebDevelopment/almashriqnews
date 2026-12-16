@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from 'next'
 import localFont from 'next/font/local'
 import './globals.css'
+import Header from '@/components/Header'
+import Footer from '@/components/Footer'
 import { SITE_DESCRIPTION, SITE_INITIALS, SITE_NAME } from '@/lib/brand'
 
 /*
@@ -9,7 +11,7 @@ import { SITE_DESCRIPTION, SITE_INITIALS, SITE_NAME } from '@/lib/brand'
  * hop before the masthead paints.
  */
 
-/* UI: masthead, headlines, navigation, kickers, meta lines and forms. */
+/* UI and compact news lists. */
 const ui = localFont({
   src: '../fonts/LibreFranklin-Variable.woff2',
   weight: '100 900',
@@ -41,7 +43,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
 const pageTitle = `${SITE_NAME} (${SITE_INITIALS}) — Breaking news, world, business, tech, sport & culture`
 
 export const viewport: Viewport = {
-  themeColor: '#c8102e',
+  themeColor: '#154ee8',
   colorScheme: 'light',
 }
 
@@ -66,11 +68,11 @@ export const metadata: Metadata = {
   authors: [{ name: SITE_NAME }],
   icons: {
     icon: [
-      { url: '/favicon.ico', type: 'image/x-icon', sizes: '16x16 32x32 48x48 64x64' },
-      { url: '/favicon.svg', type: 'image/svg+xml' },
+      { url: '/favicon.ico?v=2', type: 'image/x-icon', sizes: '16x16 32x32 48x48 64x64' },
+      { url: '/favicon.svg?v=2', type: 'image/svg+xml', sizes: 'any' },
       { url: '/logo.png', type: 'image/png', sizes: '512x512' },
     ],
-    shortcut: '/favicon.ico',
+    shortcut: '/favicon.ico?v=2',
     apple: '/apple-icon.png',
   },
   manifest: '/site.webmanifest',
@@ -104,7 +106,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${ui.variable} ${editorial.variable}`}>
-      <body>{children}</body>
+      <body>
+        <Header />
+        {children}
+        <Footer />
+      </body>
     </html>
   )
 }

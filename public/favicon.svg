@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="ALMA SHRIQ NEWS">
-  <circle cx="32" cy="32" r="32" fill="#c8102e"/>
-  <path d="M12.8 38.4A19.2 19.2 0 0 1 51.2 38.4Z" fill="#ffffff"/>
-  <rect x="7.04" y="38.4" width="49.92" height="4.48" fill="#ffffff"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100" role="img" aria-label="Alma Shriq News"><g fill="#154ee8"><g transform="rotate(-32 50 50)">
+  <path d="M1 40A50 50 0 0 1 97 33C74 9 18 19 1 40Z"/>
+  <path d="M0 52C18 25 82 13 99.7 45C77 27 20 49 4.8 71A50 50 0 0 1 0 52Z"/>
+  <path d="M9 78.6C27 53 88 33 100 51C100 57 99 63 96.6 68C80 55 34 74 24 92.7A50 50 0 0 1 9 78.6Z"/>
+  <path d="M32 96.65C45 77 84 64 94 73.75A50 50 0 0 1 32 96.65Z"/>
+</g></g></svg>
